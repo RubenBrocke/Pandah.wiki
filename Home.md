@@ -1,6 +1,7 @@
 --Documentation for the Pandah language--
 
-Chapter 1. Hello World
+###Chapter 1. Hello World
+
 A pandah program always starts itself in the "Main" function of the "Program" class.
 to create a running program one should first create this Program class.
 this is is done by typing "class Program" in the first line.
@@ -61,7 +62,7 @@ We can now create our final Hello World program:
 
 when interpreted you should get the output: Hello World!
 
-Chapter 2: Fundamentals
+###Chapter 2: Fundamentals
 
 **Statements**
 Everything you do in pandah is started with a statement keyword.

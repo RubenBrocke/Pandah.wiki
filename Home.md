@@ -17,6 +17,7 @@ This example uses the brackets on a new line.
 
 As said before the next thing a default pandah program has is a main function.
 A main function looks like this:
+
 	function Main <- void
 	{
 

@@ -7,6 +7,7 @@ this is is done by typing "class Program" in the first line.
 like many other languages the class and its name is followed by 2 brackets.
 the positioning of these brackets are completely left to the user.
 An example:
+
 	class Program
 	{
 
